@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikrofon Yakalama Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="oyun-cercevesi">
+        <!-- ANA EKRAN -->
+        <div id="ana-ekran">
+            <div class="ana-icerik">
+                <h1>MİKROFON YAKALA</h1>
+                <p>Yukarıdan düşen mikrofonları topla!</p>
+                <button id="basla-butonu">OYUNA BAŞLA</button>
+            </div>
+        </div>
+
+        <!-- OYUN EKRANI -->
+        <div id="oyun-ekrani" class="gizli">
+            <div id="ust-bilgi">
+                <span>Skor: <b id="skor">0</b></span>
+                <button id="ses-butonu">🔊 Sesi Kapat</button>
+            </div>
+            <canvas id="oyunTuvali" width="400" height="600"></canvas>
+            <p id="ipucu">Sağ ve Sol ok tuşlarıyla hareket et!</p>
+        </div>
+    </div>
+
+    <!-- SES DOSYALARI -->
+    <audio id="arkaPlanMuzigi" src="muzik.mp3" loop></audio>
+    <audio id="toplamaSesi" src="toplama.mp3"></audio>
+    <audio id="gameoverSesi" src="gameover.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
